@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Object Example</title>
+</head>
+<body>
+    <h2>Thông tin sinh viên</h2>
+    <script>
+        function Student(name,numberID,gender){
+            this.name = name;
+            this.numberID = numberID;
+            this.gender = gender;
+            this.Intt= function(){
+                document.write("tên: "+ this.name + "<br>"+
+            "mã số: "+ this.numberID +"<br>"+
+            "giới tính: "+ this.gender)
+            }
+        }
+        var student1 = new Student("jack","69","nam");
+        student1.Intt();
+    </script>
+</body>
+</html>

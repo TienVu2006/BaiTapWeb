@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Object Example</title>
+</head>
+<body>
+    <h2>Thông tin User</h2>
+    <div id="User"></div>
+
+    <script>
+        function User(name,age,){
+            this.name = name;
+            this.age = age;
+            this.inTT = function(){
+                document.write("NAME: "+ User1.name + "<br>"+
+            "AGE: "+ User1.age+"<br>"+"SURNAME: "+this.surname)
+            }
+        }
+        var User1 = new User("Max","20");
+            User1.surname ="Lee";
+            User1.age=30;
+            User1.inTT();
+    </script>
+</body>
+</html>
